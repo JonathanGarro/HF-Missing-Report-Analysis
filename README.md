@@ -17,7 +17,7 @@ You'll need Python 3.8+ and `pip` installed.
 2. **Set up a virtual environment** (recommended):
    ```bash
    python -m venv venv
-   source venv/bin/activate  # On Windows use `venv\Scripts\activate`
+   source venv/bin/activate
    ```
 3. **Install dependencies**:
    ```bash
